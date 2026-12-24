@@ -38,6 +38,7 @@
 **WS11 «DevOps та експлуатація» (Вт 17.11.2026)** — набір ops-kit (smoke кожного деплою, алерт, Dependabot, реліз),
 runbook продукту [docs/runbook.md](docs/runbook.md) і розбір інциденту на слайдах:
 [docs/demo/RUNBOOK-ws11.md](docs/demo/RUNBOOK-ws11.md), локальні докази — `docs/demo/evidence-ws11/`.
+Курс завершено: автоматичні оновлення Dependabot вимкнено (`.github/dependabot.yml` видалено).
 
 ---
 
